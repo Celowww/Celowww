@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="40" viewBox="0 0 158 40" fill="none">
+  <defs>
+    <linearGradient id="btnGold" x1="0" y1="0" x2="158" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6D7BE"/>
+      <stop offset="100%" stop-color="#C5AE8B"/>
+    </linearGradient>
+  </defs>
+  <rect width="158" height="40" rx="20" fill="url(#btnGold)"/>
+  <circle cx="26" cy="20" r="4" fill="#07080A"/>
+  <text x="91" y="24.5" text-anchor="middle" fill="#07080A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.2">Портфолио</text>
+</svg>

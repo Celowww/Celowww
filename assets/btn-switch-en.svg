@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="40" viewBox="0 0 184 40" fill="none">
+  <rect x="0.5" y="0.5" width="183" height="39" rx="19.5" fill="#0B0D11" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <rect x="11" y="9" width="32" height="22" rx="11" fill="#C5AE8B" fill-opacity="0.16" stroke="#C5AE8B" stroke-opacity="0.34" stroke-width="1"/>
+  <text x="27" y="23.5" text-anchor="middle" fill="#DFD0B8" font-family="'SF Mono', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700">EN</text>
+  <text x="111" y="24" text-anchor="middle" fill="#D1D5DB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">English version</text>
+</svg>
