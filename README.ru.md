@@ -14,27 +14,34 @@
 
 ### Подход и фокус
 
-Собираю цифровые продукты на стыке **ИИ-агентов**, **чистых веб-интерфейсов** и **кодового видео-продакшна 4K/60 FPS**. Беру задачу целиком под ключ — от структуры и текстов до кода, API-интеграций и проверки результата в браузере.
+Собираю цифровые продукты на стыке **ИИ-агентов**, **чистых веб-интерфейсов** и **кодового видео-продакшна 4K/60 FPS**. Беру задачу целиком под ключ — от структуры и текстов до API-интеграций, облачной аналитики и проверки результата в браузере.
 
 ---
 
-### Ключевые проекты
+### Активные проекты
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <strong>01 // ЛИЧНОЕ ПОРТФОЛИО</strong><br />
-      <h3><a href="https://celowww.github.io/portfolio/">PORTFOLIO — CELOWWWW</a></h3>
-      Персональный сайт-портфолио с интерактивной живой сборкой страницы, локализацией RU/EN и витриной роликов 60 FPS.<br /><br />
-      <code>HTML/CSS/JS</code> · <code>Interactive UI</code> · <code>RU/EN</code><br /><br />
+    <td width="33.3%" valign="top">
+      <strong>01 // ПОРТФОЛИО И КАБИНЕТ</strong><br />
+      <h3><a href="https://celowww.github.io/portfolio/">CELOWWWW Portfolio</a></h3>
+      Интерактивное портфолио RU/EN с живой сборкой страницы и закрытым единым PWA-кабинетом (Авто и AI) на Supabase: сбор метрик 5 площадок каждые 15 минут и Web Push-уведомления.<br /><br />
+      <code>Vanilla JS</code> · <code>PWA</code> · <code>Supabase</code><br /><br />
       <a href="https://celowww.github.io/portfolio/"><strong>Живой сайт</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Celowww/portfolio">Репозиторий</a>
     </td>
-    <td width="50%" valign="top">
-      <strong>02 // ФЛАГМАНСКАЯ СИСТЕМА</strong><br />
-      <h3><a href="https://celowww.github.io/revaro/">REVARO — База авто и медиа-конвейер</a></h3>
-      Интерактивная база реальных цен, поколений и калькулятор стоимости владения авто в РФ (Web + Telegram Mini App) на базе 6-слойного конвейера AI и Remotion.<br /><br />
-      <code>Web + Mini App</code> · <code>Remotion 4K/60 FPS</code> · <code>5-API Pipeline</code><br /><br />
+    <td width="33.3%" valign="top">
+      <strong>02 // АВТО-ЭКОСИСТЕМА</strong><br />
+      <h3><a href="https://celowww.github.io/revaro/">REVARO Cars</a></h3>
+      Интерактивная база реальных цен в РФ (<strong>23 модели · 38 поколений · 76 модификаций</strong>), сравнение лоб в лоб и калькулятор владения (сайт и Telegram Mini App).<br /><br />
+      <code>Web + Mini App</code> · <code>Remotion 60 FPS</code> · <code>5 API</code><br /><br />
       <a href="https://celowww.github.io/revaro/"><strong>Открыть базу</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Celowww/revaro">Репозиторий</a>
+    </td>
+    <td width="33.3%" valign="top">
+      <strong>03 // НЕЙРОСЕТИ НА ПРАКТИКЕ</strong><br />
+      <h3><a href="https://celowww.github.io/revaro-ai/">REVARO AI</a></h3>
+      Сайт канала REVARO AI: готовые промпты с копированием в клик, объёмные Canvas-сцены и лаборатория сборки роя агентов. Строгий CSP и ноль сторонних скриптов.<br /><br />
+      <code>Canvas 3D</code> · <code>Strict CSP</code> · <code>Zero Deps</code><br /><br />
+      <a href="https://celowww.github.io/revaro-ai/"><strong>Открыть сайт</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Celowww/revaro-ai">Репозиторий</a>
     </td>
   </tr>
 </table>
@@ -46,12 +53,12 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <strong>01 // AI И БОТЫ</strong><br /><br />
-      Автоматизация рутины, Telegram-боты под заявки и каталоги, связки через официальные API и локальный GPU-апскейл на Real-ESRGAN.
+      <strong>01 // AI И АВТОМАТИЗАЦИЯ</strong><br /><br />
+      Сценарии для агентов, Telegram-боты, функции Supabase Edge и <code>pg_cron</code>, Web Push-уведомления и связки с официальными API пяти соцсетей.
     </td>
     <td width="33.3%" valign="top">
       <strong>02 // САЙТЫ И ИНТЕРФЕЙСЫ</strong><br /><br />
-      Быстрые адаптивные лендинги, портфолио и интерактивные веб-базы с кастомной микро-анимацией и чистой типографикой RU/EN.
+      Быстрые сайты без тяжёлых сборщиков, интерактивные каталоги и устанавливаемые PWA для iPhone с плавной микро-анимацией и чистой типографикой RU/EN.
     </td>
     <td width="33.3%" valign="top">
       <strong>03 // МОУШН 60 FPS</strong><br /><br />
@@ -72,6 +79,7 @@
 
 <div align="center">
 
-**Прямая связь:** &nbsp; <a href="https://celowww.github.io/portfolio/"><strong>celowww.github.io/portfolio</strong></a> &nbsp;·&nbsp; <a href="https://t.me/celowwww"><strong>t.me/celowwww</strong></a>
+**Прямая связь:** &nbsp; <a href="https://celowww.github.io/portfolio/"><strong>celowww.github.io/portfolio</strong></a> &nbsp;·&nbsp; <a href="https://t.me/celowwww"><strong>t.me/celowwww</strong></a><br />
+<sub>Обновлено: 25 декабря 2026</sub>
 
 </div>

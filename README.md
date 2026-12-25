@@ -14,27 +14,34 @@
 
 ### Focus
 
-I build digital products at the intersection of **AI agents**, **clean web interfaces**, and **programmatic 4K/60 FPS video production**. Everything is engineered end-to-end — from architecture and copy to production code, API integrations, and live browser verification.
+I build digital products at the intersection of **AI agents**, **clean web interfaces**, and **programmatic 4K/60 FPS video production**. Everything is engineered end-to-end — from architecture and copy to API integrations, automated cloud analytics, and live verification.
 
 ---
 
-### Selected Work
+### Active Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <strong>01 // PERSONAL PORTFOLIO</strong><br />
-      <h3><a href="https://celowww.github.io/portfolio/">PORTFOLIO — CELOWWWW</a></h3>
-      Interactive portfolio featuring a live multi-agent page build sequence, RU/EN localization, and a 60 FPS motion showcase.<br /><br />
-      <code>HTML/CSS/JS</code> · <code>Interactive UI</code> · <code>RU/EN</code><br /><br />
+    <td width="33.3%" valign="top">
+      <strong>01 // PORTFOLIO &amp; CABINET</strong><br />
+      <h3><a href="https://celowww.github.io/portfolio/">CELOWWWW Portfolio</a></h3>
+      Interactive RU/EN portfolio with a live build sequence plus a private PWA owner cabinet (Auto &amp; AI) powered by Supabase: 15-minute cloud metrics across 5 platforms and Web Push alerts.<br /><br />
+      <code>Vanilla JS</code> · <code>PWA</code> · <code>Supabase</code><br /><br />
       <a href="https://celowww.github.io/portfolio/"><strong>Live Site</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Celowww/portfolio">Repository</a>
     </td>
-    <td width="50%" valign="top">
-      <strong>02 // FLAGSHIP SYSTEM</strong><br />
-      <h3><a href="https://celowww.github.io/revaro/">REVARO — Car Pricing &amp; Media System</a></h3>
-      Interactive database of real car prices, generations, and ownership cost calculator in Russia (Web + Telegram Mini App), backed by a 6-layer AI/Remotion production pipeline.<br /><br />
-      <code>Web + Mini App</code> · <code>Remotion 4K/60 FPS</code> · <code>5-API Pipeline</code><br /><br />
+    <td width="33.3%" valign="top">
+      <strong>02 // AUTOMOTIVE SYSTEM</strong><br />
+      <h3><a href="https://celowww.github.io/revaro/">REVARO Cars</a></h3>
+      Interactive Russian car price database (<strong>23 models · 38 generations · 76 trims</strong>), head-to-head comparison, and ownership cost calculator (Web + Telegram Mini App).<br /><br />
+      <code>Web + Mini App</code> · <code>Remotion 60 FPS</code> · <code>5 APIs</code><br /><br />
       <a href="https://celowww.github.io/revaro/"><strong>Live Base</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Celowww/revaro">Repository</a>
+    </td>
+    <td width="33.3%" valign="top">
+      <strong>03 // AI IN PRACTICE</strong><br />
+      <h3><a href="https://celowww.github.io/revaro-ai/">REVARO AI</a></h3>
+      Applied AI channel site with ready-to-copy prompts, interactive 3D Canvas scenes, and an agent-swarm build lab. Strict CSP and zero third-party scripts.<br /><br />
+      <code>Canvas 3D</code> · <code>Strict CSP</code> · <code>Zero Deps</code><br /><br />
+      <a href="https://celowww.github.io/revaro-ai/"><strong>Live Site</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Celowww/revaro-ai">Repository</a>
     </td>
   </tr>
 </table>
@@ -46,12 +53,12 @@ I build digital products at the intersection of **AI agents**, **clean web inter
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <strong>01 // AI &amp; BOTS</strong><br /><br />
-      Autonomous workflows, Telegram bots for leads and catalogs, multi-API pipelines, and local GPU upscaling via Real-ESRGAN.
+      <strong>01 // AI &amp; AUTOMATION</strong><br /><br />
+      Agent workflows, Telegram bots, Supabase Edge Functions with <code>pg_cron</code>, Web Push pipelines, and official 5-platform API integrations.
     </td>
     <td width="33.3%" valign="top">
       <strong>02 // WEB &amp; INTERFACES</strong><br /><br />
-      Fast responsive landing pages, portfolios, and interactive web databases with custom micro-motion and clean RU/EN typography.
+      Fast zero-build websites, interactive catalogs, and installable iPhone PWAs with custom micro-motion and clean RU/EN typography.
     </td>
     <td width="33.3%" valign="top">
       <strong>03 // MOTION 60 FPS</strong><br /><br />
@@ -72,6 +79,7 @@ I build digital products at the intersection of **AI agents**, **clean web inter
 
 <div align="center">
 
-**Direct Contact:** &nbsp; <a href="https://celowww.github.io/portfolio/"><strong>celowww.github.io/portfolio</strong></a> &nbsp;·&nbsp; <a href="https://t.me/celowwww"><strong>t.me/celowwww</strong></a>
+**Direct Contact:** &nbsp; <a href="https://celowww.github.io/portfolio/"><strong>celowww.github.io/portfolio</strong></a> &nbsp;·&nbsp; <a href="https://t.me/celowwww"><strong>t.me/celowwww</strong></a><br />
+<sub>Updated: December 25, 2026</sub>
 
 </div>
